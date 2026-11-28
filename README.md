@@ -44,3 +44,7 @@ The [n8n workflow notes](docs/n8n-workflows.md) describe a separate automation s
 ## Feedback
 
 If your team tries the pipeline, [open a GitHub issue](https://github.com/brokkk/automation-content/issues/new) with the step you tried, the expected behavior, and a reproducible example. Use fictional content and redact credentials from screenshots and logs.
+
+## License
+
+AI Content Pipeline is available under the [MIT License](LICENSE).

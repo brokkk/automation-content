@@ -1,6 +1,7 @@
 {
     "name": "ai-content-server",
     "version": "1.0.0",
+    "license": "MIT",
     "type": "module",
     "scripts": {
         "start": "node dist/index.js",
